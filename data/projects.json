@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "nama": "Rekonstruksi Jalan Bojonggede - Depok (Pilot Project)",
+    "kecamatan": "Bojonggede",
+    "rencana": 85,
+    "realisasi": 78,
+    "kendala": "Curah hujan ekstrim / Cuaca buruk",
+    "mapTop": "35%",
+    "mapLeft": "28%"
+  },
+  {
+    "id": 2,
+    "nama": "Pembangunan Jembatan Penyeberangan Umum Margonda",
+    "kecamatan": "Pancoran Mas",
+    "rencana": 60,
+    "realisasi": 65,
+    "kendala": "Tidak ada kendala",
+    "mapTop": "55%",
+    "mapLeft": "50%"
+  },
+  {
+    "id": 3,
+    "nama": "Rehabilitasi Saluran Drainase Utama GDC",
+    "kecamatan": "Sukmajaya",
+    "rencana": 90,
+    "realisasi": 72,
+    "kendala": "Keterlambatan mobilisasi material/alat berat",
+    "mapTop": "20%",
+    "mapLeft": "70%"
+  },
+  {
+    "id": 4,
+    "nama": "Peningkatan Jalan Lingkungan Kelurahan Depok Jaya",
+    "kecamatan": "Pancoran Mas",
+    "rencana": 40,
+    "realisasi": 42,
+    "kendala": "Tidak ada kendala",
+    "mapTop": "70%",
+    "mapLeft": "40%"
+  }
+]
